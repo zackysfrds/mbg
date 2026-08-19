@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untuk Widianisa ♡</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&family=Poppins:wght@400;500;600;700&display=swap');
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:Poppins,sans-serif;
+  background:#dfeaf5;
+  color:#173b63;
+  overflow-x:hidden;
+}
+body:before{
+  content:"";
+  position:fixed;inset:0;z-index:-2;
+  background:
+    radial-gradient(circle at 12% 10%,rgba(255,255,255,.95),transparent 25%),
+    radial-gradient(circle at 88% 25%,rgba(255,255,255,.8),transparent 27%),
+    linear-gradient(135deg,#f4f8fc 0%,#d6e5f2 48%,#eef5fb 100%);
+}
+body:after{
+  content:"♡  ♥  ♡  ♥  ♡  ♥  ♡";
+  position:fixed;inset:0;z-index:-1;
+  color:rgba(36,84,127,.10);
+  font-size:28px;letter-spacing:55px;
+  line-height:110px;
+  transform:rotate(-12deg) scale(1.2);
+  pointer-events:none;
+}
+
+.hidden{display:none!important}
+#letter{min-height:100vh}
+.page{
+  min-height:100vh;
+  position:relative;
+  padding:55px 6vw 125px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+}
+.page:before,.page:after{
+  content:"✿";
+  position:absolute;
+  color:#739bc2;
+  opacity:.55;
+  font-size:90px;
+  font-family:serif;
+}
+.page:before{left:-18px;top:35px;transform:rotate(-20deg)}
+.page:after{right:-10px;top:-10px;transform:rotate(25deg)}
+
+.card{
+  width:min(920px,100%);
+  min-height:78vh;
+  position:relative;
+  border:1px solid rgba(210,53,103,.16);
+  border-radius:24px;
+  background:rgba(248,252,255,.82);
+  box-shadow:0 20px 60px rgba(135,19,60,.13);
+  backdrop-filter:blur(5px);
+  padding:55px 45px;
+  text-align:center;
+}
+
+.flower{
+  position:absolute;
+  color:#739bc2;
+  font-size:42px;
+  opacity:.7;
+}
+.f1{top:20px;left:25px}.f2{top:28px;right:28px}
+.f3{bottom:35px;left:20px}.f4{bottom:25px;right:20px}
+
+.tag{
+  display:inline-flex;
+  gap:8px;
+  align-items:center;
+  padding:8px 18px;
+  border:1px solid #abc6dd;
+  border-radius:25px;
+  background:#f4f8fc;
+  color:#28557f;
+  font-weight:600;
+  font-size:13px;
+}
+.music-mini{
+  position:absolute;
+  right:35px;top:28px;
+  width:52px;height:52px;border-radius:50%;
+  display:grid;place-items:center;
+  background:#b8184e;color:#fff;font-size:24px;
+  box-shadow:0 7px 18px rgba(167,24,72,.25);
+  cursor:pointer;
+}
+.music-mini small{
+  position:absolute;top:58px;white-space:nowrap;
+  color:#315d85;font-size:10px;
+}
+.script{
+  font-family:"Dancing Script",cursive;
+  font-weight:700;
+  color:#173b63;
+}
+.cover h1{font-size:78px;line-height:.95;margin-top:50px}
+.cover .subtitle{font-size:17px;margin:25px auto;max-width:390px;color:#3d5870}
+.heart{font-size:27px;margin:15px 0;color:#24547f}
+.open-btn{
+  margin-top:25px;
+  border:0;
+  border-radius:8px;
+  padding:17px 54px;
+  background:linear-gradient(180deg,#24547f,#173d63);
+  color:white;
+  font-size:16px;font-weight:700;
+  box-shadow:0 9px 18px rgba(180,25,77,.3);
+  cursor:pointer;
+  transition:.2s;
+}
+.open-btn:hover{transform:translateY(-2px);filter:brightness(1.05)}
+
+.page-title{
+  font-family:"Dancing Script",cursive;
+  font-size:46px;color:#173b63;margin-bottom:14px;
+}
+.text{
+  color:#3d5870;font-size:14px;line-height:1.9;
+  max-width:670px;margin:0 auto;
+}
+.photo{
+  width:min(680px,100%);
+  aspect-ratio:16/9;
+  margin:25px auto 35px;
+  padding:12px;
+  background:#fff;
+  box-shadow:0 8px 22px rgba(90,20,45,.13);
+  transform:rotate(-1deg);
+}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.tape{
+  position:absolute;
+  width:90px;height:27px;
+  background:rgba(246,174,161,.55);
+  top:112px;left:calc(50% - 380px);
+  transform:rotate(-18deg);
+}
+
+.polaroids{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(170px,1fr));
+  gap:25px;
+  max-width:650px;
+  margin:28px auto;
+}
+.polaroid{
+  background:white;padding:10px 10px 16px;
+  box-shadow:0 8px 18px rgba(80,15,40,.12);
+  transform:rotate(-1.5deg);
+}
+.polaroid:nth-child(2){transform:rotate(1.5deg)}
+.polaroid:nth-child(3){transform:rotate(1deg)}
+.polaroid:nth-child(4){transform:rotate(-1deg)}
+.polaroid img{
+  width:100%;aspect-ratio:1.35;object-fit:cover;
+}
+.polaroid p{font-size:11px;font-weight:600;margin-top:8px;color:#315d85}
+.num{
+  float:right;background:#b9d1e6;color:#743040;
+  border-radius:50%;width:25px;height:25px;
+  display:grid;place-items:center;font-size:11px;
+}
+.quote{
+  display:inline-block;
+  margin:35px auto;
+  padding:18px 30px;
+  background:#d6e7f5;border-radius:12px;
+  font-weight:600;color:#8e2546;
+}
+
+.player{
+  position:fixed;left:50%;bottom:14px;
+  transform:translateX(-50%);
+  width:min(950px,94vw);
+  height:74px;z-index:30;
+  border-radius:15px;
+  background:linear-gradient(90deg,#153b62,#24547f);
+  color:white;
+  display:flex;align-items:center;
+  padding:9px 15px;gap:13px;
+  box-shadow:0 12px 35px rgba(116,12,49,.28);
+}
+.album{
+  width:50px;height:50px;border-radius:5px;object-fit:cover;
+  background:#fff;flex:none;
+}
+.track{min-width:150px;flex:1;overflow:hidden}
+.track b{display:block;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.track span{display:block;font-size:11px;opacity:.9;margin-top:3px}
+.controls{display:flex;align-items:center;gap:20px;font-size:22px}
+.controls button{
+  border:0;background:none;color:white;cursor:pointer;font-size:22px;
+}
+.play{
+  width:42px;height:42px;border-radius:50%;
+  background:#fff!important;color:#b8184e!important;
+  display:grid;place-items:center;
+}
+.progress{
+  position:absolute;left:75px;right:190px;bottom:8px;height:3px;
+  background:rgba(255,255,255,.3);border-radius:5px;
+}
+.progress i{display:block;height:100%;width:0;background:white;border-radius:5px}
+
+.last{
+  display:flex;flex-direction:column;align-items:center;
+  justify-content:center;
+}
+.last h2{font-size:50px;max-width:600px}
+.last .bigheart{font-size:65px;color:#24547f;margin:20px}
+
+.overlay{
+  position:fixed;inset:0;z-index:100;
+  background:rgba(88,5,31,.9);
+  display:flex;align-items:center;justify-content:center;
+  opacity:0;pointer-events:none;transition:.35s;
+}
+.overlay.show{opacity:1;pointer-events:auto}
+.now{
+  width:min(400px,88vw);text-align:center;color:#fff;
+}
+.now .coverart{
+  width:220px;height:220px;border-radius:12px;
+  object-fit:cover;display:block;margin:0 auto 25px;
+  box-shadow:0 15px 45px rgba(0,0,0,.3);
+}
+.now h3{font-size:20px}.now p{opacity:.8;margin-top:5px}
+.close{
+  position:absolute;right:28px;top:22px;
+  color:white;background:none;border:0;font-size:34px;cursor:pointer;
+}
+.now .bar{height:4px;background:rgba(255,255,255,.3);margin:25px 0 15px}
+.now .bar i{display:block;width:0;height:100%;background:white}
+.now-controls{display:flex;justify-content:center;gap:35px;align-items:center}
+.now-controls button{background:none;border:0;color:#fff;font-size:27px}
+.now-controls .bigplay{
+  width:65px;height:65px;border-radius:50%;
+  background:#fff;color:#8e1741;font-size:27px;
+}
+
+@media(max-width:600px){
+  .page{padding:25px 14px 115px}
+  .card{padding:42px 18px;min-height:90vh;border-radius:18px}
+  .cover h1{font-size:57px;margin-top:60px}
+  .music-mini{right:20px}
+  .page-title{font-size:38px}
+  .polaroids{gap:13px}
+  .polaroid{padding:7px 7px 12px}
+  .polaroid p{font-size:9px}
+  .player{height:68px;padding:8px}
+  .controls{gap:9px}
+  .controls button{font-size:18px}
+  .play{width:38px;height:38px}
+  .progress{left:68px;right:155px}
+  .last h2{font-size:38px}
+}
+</style>
+</head>
+
+<body>
+
+<section id="cover" class="page">
+  <div class="card cover">
+    <span class="flower f1">✿</span><span class="flower f2">✿</span>
+    <span class="flower f3">✿</span><span class="flower f4">✿</span>
+
+    
+    <button class="music-mini" onclick="toggleMusic()" aria-label="Putar musik">♫<small>Putar Musik</small></button>
+
+    <h1 class="script">Untuk<br>Widianisa</h1>
+    <p class="subtitle">aku cuma mau ngomong...</p>
+    
+
+    <button class="open-btn" onclick="openLetter()">✉ &nbsp; Buka Surat</button>
+
+    <div style="position:absolute;right:35px;bottom:40px;font-size:68px">🌸</div>
+    <div style="position:absolute;right:95px;bottom:40px;font-size:50px">🧸</div>
+  </div>
+</section>
+
+<main id="letter" class="hidden">
+
+<section class="page">
+  <div class="card">
+    <span class="flower f1">✿</span><span class="flower f2">✿</span>
+    <div class="tape"></div>
+    <h2 class="page-title">Hai Widianisa,</h2>
+    <p class="text">
+      Sejak pertama kali kita chat, aku gak pernah nyangka kalau seseorang yang awalnya kupuji, sekarang bisa jadi seseorang yang berarti buat hidupku. (mff alay)
+    </p>
+
+    <div class="photo">
+      <img src="foto-utama.jpg" alt="Foto utama"
+           onerror="this.src='https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80'">
+    </div>
+
+    <p class="text">
+      Kamu bukan cuma sekadar hadir, tapi kamu ngasih warna.<br>
+      Kamu bikin hari-hariku jadi lebih berarti.<br>
+      Terima kasih sudah mau menerima aku yang cuek ini (hoax).
+    </p>
+    <div class="heart">♥</div>
+  </div>
+</section>
+
+<section class="page">
+  <div class="card">
+    <h2 class="page-title">Foto-foto kamu yang aku suka <br>  ♡</h2>
+    <div class="polaroids">
+      <div class="polaroid">
+        <img src="foto1.jpg" alt="Momen 1" onerror="this.src='https://images.unsplash.com/photo-1496440737103-cd596325d314?auto=format&fit=crop&w=700&q=80'">
+        <p>Senyum kamu <span class="num">1</span><br>manis buat ak meleleh.</p>
+      </div>
+      <div class="polaroid">
+        <img src="foto2.jpg" alt="Momen 2" onerror="this.src='https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=700&q=80'">
+        <p>yang ini apalagi<span class="num">2</span><br>kaya artis papan atas </p>
+      </div>
+      <div class="polaroid">
+        <img src="foto3.jpg" alt="Momen 3" onerror="this.src='https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=700&q=80'">
+        <p>lucu pipinya seperti bakpao, <span class="num">3</span><br>gemashhhh</p>
+      </div>
+      <div class="polaroid">
+        <img src="foto4.jpg" alt="Momen 4" onerror="this.src='https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&fit=crop&w=700&q=80'">
+        <p>walaupun blur, <span class="num">4</span><br>tidak mengurangi kecantikan kamu sedikitpun..</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="page">
+  <div class="card">
+    <span class="flower f1">✿</span><span class="flower f4">✿</span>
+    <h2 class="page-title">Aku mungkin bukan orang yang<br>sempurna,</h2>
+    <p class="text" style="margin-top:30px">
+      Tapi aku janji akan selalu berusaha<br>
+      buat jadi yang terbaik buat kamu.
+    </p>
+
+    <div class="heart" style="font-size:25px;letter-spacing:12px">♥ ♥ ♥</div>
+
+    <p class="text" style="margin-top:25px">
+      Terima kasih udah percaya,<br>
+      terima kasih udah sabar,<br>
+      terima kasih udah jadi kamu.
+    </p>
+
+    <div class="quote">Semoga kita selalu bersama<br>dan banyak cerita indah kedepannya.</div>
+    <div style="font-size:60px">🧸 🌷 🧸</div>
+  </div>
+</section>
+
+<section class="page">
+  <div class="card last">
+    <span class="flower f1">✿</span><span class="flower f2">✿</span>
+    <h2 class="script">Terima kasih<br> sudah menjadi bagian<br>terindah di hidupku</h2>
+    <div class="bigheart">♡</div>
+    <p class="text">Aku sayang kamu<br>lebih dari my goat ronaldo.</p>
+    <button class="open-btn" onclick="showPlayer()"> Dari Jacyy untuk Widianisa </button>
+    <div style="font-size:58px;margin-top:25px">🌹 🧸 💗</div>
+  </div>
+</section>
+
+</main>
+
+<div class="player" id="player">
+  <img class="album" src="album.jpg" alt="Album"
+       onerror="this.src='https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=300&q=80'">
+  <div class="track">
+    <b>Staying</b>
+    <span>Lizzy McAlpine</span>
+  </div>
+  <div class="controls">
+    <button onclick="prev()">‹|</button>
+    <button class="play" id="playBtn" onclick="toggleMusic()">▶</button>
+    <button onclick="next()">|›</button>
+    <button onclick="showPlayer()">☷</button>
+  </div>
+  <div class="progress"><i id="progress"></i></div>
+</div>
+
+<div class="overlay" id="musicOverlay">
+  <button class="close" onclick="hidePlayer()">×</button>
+  <div class="now">
+    <div style="font-size:13px;margin-bottom:18px">Sedang diputar ♫</div>
+    <img class="coverart" src="album.jpg" alt="Album"
+         onerror="this.src='https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=600&q=80'">
+    <h3>Staying</h3>
+    <p>Lizzy McAlpine</p>
+    <div class="bar"><i id="overlayProgress"></i></div>
+    <div class="now-controls">
+      <button>⌘</button><button>◀</button>
+      <button class="bigplay" id="bigPlay" onclick="toggleMusic()">▶</button>
+      <button>▶</button><button>↻</button>
+    </div>
+    <p style="margin-top:35px">Terima kasih sudah mendengarkan <br>Aku harap kamu suka sama surat ini</p>
+  </div>
+</div>
+
+<audio id="audio" preload="metadata">
+  <source src="staying.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+const audio=document.getElementById('audio');
+const playBtn=document.getElementById('playBtn');
+const bigPlay=document.getElementById('bigPlay');
+const progress=document.getElementById('progress');
+const overlayProgress=document.getElementById('overlayProgress');
+
+function openLetter(){
+  document.getElementById('cover').classList.add('hidden');
+  document.getElementById('letter').classList.remove('hidden');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function toggleMusic(){
+  if(audio.paused){
+    audio.play().catch(()=>{});
+    playBtn.textContent='Ⅱ';
+    bigPlay.textContent='Ⅱ';
+  }else{
+    audio.pause();
+    playBtn.textContent='▶';
+    bigPlay.textContent='▶';
+  }
+}
+function showPlayer(){document.getElementById('musicOverlay').classList.add('show')}
+function hidePlayer(){document.getElementById('musicOverlay').classList.remove('show')}
+function prev(){audio.currentTime=Math.max(0,audio.currentTime-10)}
+function next(){audio.currentTime=Math.min(audio.duration||0,audio.currentTime+10)}
+
+audio.addEventListener('timeupdate',()=>{
+  if(audio.duration){
+    const p=(audio.currentTime/audio.duration)*100;
+    progress.style.width=p+'%';
+    overlayProgress.style.width=p+'%';
+  }
+});
+audio.addEventListener('ended',()=>{
+  playBtn.textContent='▶';bigPlay.textContent='▶';progress.style.width='0%';
+});
+</script>
+</body>
+</html>
